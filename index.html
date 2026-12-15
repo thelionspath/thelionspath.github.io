@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lion's Path — turn-based tactics RPG for Android</title>
+<meta name="description" content="The Lion's Path is a story-driven turn-based tactics RPG: grid battles, a crew of friends and a road guarded by six lions. Free on Google Play.">
+<meta property="og:title" content="The Lion's Path">
+<meta property="og:description" content="A dad, a steering wheel and his oddball crew of friends. Turn-based tactics RPG on a road guarded by six lions.">
+<meta property="og:image" content="https://diegowtf.github.io/img/banner.jpg">
+<meta property="og:url" content="https://diegowtf.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"The Lion's Path",
+"description":"Story-driven turn-based tactics RPG: grid battles, a crew of friends and a road guarded by six lions.",
+"gamePlatform":"Android","operatingSystem":"Android","applicationCategory":"Game",
+"genre":["Tactical RPG","Turn-based strategy"],"datePublished":"2026-11-01",
+"author":{"@type":"Person","name":"Diego Engeles"},"publisher":{"@type":"Person","name":"Diego Engeles"},
+"inLanguage":["en","ru","fr","es","de"],"image":"https://diegowtf.github.io/img/banner.jpg",
+"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+"url":"https://play.google.com/store/apps/details?id=com.lionpath.thelionspath"}
+</script>
+<style>
+:root{--bg:#14110d;--panel:#1f1a14;--line:#3a3024;--gold:#e8b84a;--gold2:#f6d27a;--text:#ece4d6;--muted:#a89c88;--green:#3fa34d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 Nunito,system-ui,sans-serif}
+a{color:var(--gold2)}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;font-weight:700;color:var(--gold);letter-spacing:.02em;line-height:1.2}
+h2{font-size:clamp(26px,4vw,38px);text-align:center;margin:0 0 8px}
+.sub{text-align:center;color:var(--muted);margin:0 0 36px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:10;background:rgba(20,17,13,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:22px;height:58px}
+nav .brand{display:flex;align-items:center;gap:10px;font-family:Cinzel,serif;color:var(--gold);text-decoration:none;font-weight:700;margin-right:auto}
+nav .brand img{width:34px;height:34px;border-radius:8px}
+nav a.l{color:var(--text);text-decoration:none;font-weight:600;font-size:15px}
+nav a.l:hover{color:var(--gold2)}
+.hero{position:relative;background:#0b1020}
+.hero .art{display:block;width:100%;max-width:1600px;margin:0 auto;aspect-ratio:16/9;object-fit:cover;-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent);mask-image:linear-gradient(to bottom,#000 70%,transparent)}
+.hero{background:linear-gradient(#0b1020 60%,var(--bg))}
+.hero .wrap{position:relative;text-align:center;padding:0 20px 56px;margin-top:-40px}
+.hero p.tag{font-size:clamp(18px,2.4vw,24px);font-weight:600;max-width:720px;margin:0 auto 26px;text-shadow:0 2px 8px #000}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--green);color:#fff;text-decoration:none;font-weight:800;font-size:18px;padding:14px 26px;border-radius:10px;box-shadow:0 4px 0 #2a6e34;transition:transform .1s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:22px;height:22px}
+.meta{margin-top:16px;color:var(--muted);font-size:15px}
+.cols{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.unused{aspect-ratio:16/9;background:#000 url(img/shot01.jpg) center/cover;border:1px solid var(--line);border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:700}
+.unused2{background:rgba(0,0,0,.7);padding:10px 16px;border-radius:8px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-size:18px;margin:0 0 6px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(440px,1fr));gap:14px}
+.gallery img{width:100%;display:block;border-radius:10px;border:1px solid var(--line);cursor:zoom-in}
+.crew{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.crew .card{text-align:center}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{color:var(--muted);width:40%;padding-right:12px}
+.dl a{display:block;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.dl a:hover{color:#fff}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:14px;text-align:center}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:20;cursor:zoom-out}
+#lb img{max-width:95vw;max-height:92vh;border-radius:8px}
+@media(max-width:800px){.cols{grid-template-columns:1fr}nav a.l{display:none}.hero .wrap{margin-top:0}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#"><img src="img/icon.png" alt="">The Lion's Path</a>
+  <a class="l" href="#about">About</a>
+  <a class="l" href="#features">Features</a>
+  <a class="l" href="#screens">Screenshots</a>
+  <a class="l" href="#press">Press kit</a>
+</div></nav>
+
+<header class="hero"><img class="art" src="img/banner.jpg" alt="The Lion's Path key art"><div class="wrap">
+  <h1 style="position:absolute;left:-9999px">The Lion's Path</h1>
+  <p class="tag">A dad, a steering wheel and his oddball crew of friends.<br>Turn-based tactics RPG on a road guarded by six lions.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.lionpath.thelionspath&amp;referrer=utm_source%3Dsite">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1zm11 11.4 2.5 2.6-11.6 6.6 9.1-9.2zm3.8-4 2.7 1.6c.8.5.8 1.8 0 2.3l-2.7 1.6-2.8-2.7 2.8-2.8zM5.5 1.6l11.6 6.6-2.5 2.6-9.1-9.2z"/></svg>
+    Get it on Google Play</a>
+  <div class="meta">Free · Android · Offline · EN / RU / FR / ES / DE</div>
+</div></header>
+
+<section id="about"><div class="wrap" style="max-width:780px;text-align:center">
+  <h2>Bring her home</h2>
+  <p>Daddy gathers his friends and hits the road to bring his wife home. Quite a crew: Maximus has thirty years at the factory and a rocket launcher on his shoulder, Sanya Zdarova never lets go of his ball, Batyoha is a stubbly giant with an axe, Abram talks to his drone like it's family, and Daddy himself fights with a steering wheel.</p>
+  <p>The road is guarded by six lions, and whoever reaches the end gets a wish.</p>
+  <p style="color:var(--muted)">Chapter 1 of 6 is out now. Chapter 2 arrives in January 2027.</p>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <h2>Features</h2>
+  <p class="sub">Inspired by The Banner Saga and Braveland Heroes</p>
+  <div class="feat">
+    <div class="card"><h3>Tactics on a grid</h3><p>Positioning, range and timing matter more than raw stats.</p></div>
+    <div class="card"><h3>Heroes with character</h3><p>A basic attack, two skills, a passive and a Fury-powered ultimate for each.</p></div>
+    <div class="card"><h3>Tactical effects</h3><p>Knockbacks, fire, blinds and shield breaks.</p></div>
+    <div class="card"><h3>30 stages, five acts</h3><p>Mini-bosses and a final battle against the Wooden Lion.</p></div>
+    <div class="card"><h3>A road that remembers</h3><p>Road events with choices that affect later encounters, allies and crew morale.</p></div>
+    <div class="card"><h3>A story you can see</h3><p>Animated story scenes, campfire talks and personal quests for every hero.</p></div>
+    <div class="card"><h3>Always more to do</h3><p>Heroic stages, daily challenges and the Tower of Trials.</p></div>
+    <div class="card"><h3>Fair and free</h3><p>No pay walls or ad walls, only optional rewarded ads. Fully offline.</p></div>
+  </div>
+</div></section>
+
+<section id="screens"><div class="wrap">
+  <h2>Screenshots</h2>
+  <p class="sub">Click to enlarge</p>
+  <div class="gallery">
+    <img src="img/shot01.jpg" alt="Turn-based tactical battles" loading="lazy">
+    <img src="img/shot02.jpg" alt="Road events with choices" loading="lazy">
+    <img src="img/shot03.jpg" alt="Choose your crew" loading="lazy">
+    <img src="img/shot04.jpg" alt="Wolves and living wood" loading="lazy">
+    <img src="img/shot05.jpg" alt="Face the Wooden Lion" loading="lazy">
+    <img src="img/shot06.jpg" alt="Story scenes" loading="lazy">
+    <img src="img/shot07.jpg" alt="Victory and chests" loading="lazy">
+    <img src="img/shot08.jpg" alt="Main menu" loading="lazy">
+  </div>
+</div></section>
+
+<section id="press"><div class="wrap">
+  <h2>Press kit</h2>
+  <p class="sub">Free to use in articles, videos and catalogs</p>
+  <div class="facts">
+    <table>
+      <tr><td>Title</td><td>The Lion's Path</td></tr>
+      <tr><td>Genre</td><td>Story-driven turn-based tactics RPG</td></tr>
+      <tr><td>Developer</td><td>Diego Engeles (solo indie developer)</td></tr>
+      <tr><td>Platform</td><td>Android (Google Play)</td></tr>
+      <tr><td>Release</td><td>November 1, 2026 (Chapter 1 of 6)<br>Chapter 2: January 2027</td></tr>
+      <tr><td>Price</td><td>Free, optional rewarded ads only</td></tr>
+      <tr><td>Languages</td><td>English, Russian, French, Spanish, German</td></tr>
+      <tr><td>Age rating</td><td>ESRB E10+ · PEGI 7 · USK 12</td></tr>
+      <tr><td>Play mode</td><td>Single player, fully offline, optional cloud saves</td></tr>
+    </table>
+    <div>
+      <div class="dl">
+        <a href="img/banner.jpg" download>Key art 16:9 (1920×1080)</a>
+        <a href="img/icon.png" download>Game icon</a>
+        <a href="presskit.zip" download>All screenshots, key art and icon (.zip)</a>
+      </div>
+      <p style="margin-top:22px"><b>Contact:</b> <a href="mailto:diegoengeles@gmail.com">diegoengeles@gmail.com</a></p>
+      <p style="color:var(--muted);font-size:15px">Made by one developer with an AI assistant (Claude) for code, vector art, music and translations. Story, characters and design are the developer's own; the heroes are based on real friends.</p>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div style="margin-bottom:18px"><a href="https://pixelpicked.com/game/5QaaDrcffuN/the-lions-path" target="_blank" rel="noopener"><img src="https://api.pixelpicked.com/api/badges/5QaaDrcffuN/live.png?theme=dark" width="250" height="54" alt="Approved on PixelPicked"></a></div>
+  © 2026 Diego Engeles · <a href="https://play.google.com/store/apps/details?id=com.lionpath.thelionspath">Google Play</a> · <a href="privacy.html">Privacy policy</a>
+</div></footer>
+
+<div id="lb"><img alt=""></div>
+<script>
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('.gallery img').forEach(i=>i.onclick=()=>{li.src=i.src;lb.style.display='flex'});
+lb.onclick=()=>lb.style.display='none';
+</script>
+</body>
+</html>
